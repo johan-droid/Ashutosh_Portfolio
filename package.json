@@ -9,5 +9,8 @@
     "web",
     "developer",
     "optimized"
+  ],
+  "workspaces": [
+    "apps/*"
   ]
 }
